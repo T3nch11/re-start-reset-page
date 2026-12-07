@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Re:start | Every ending deserves a new beginning</title>
+  <meta name="description" content="Submit a personal reset request and create a starting plan for your next chapter.">
+  <link rel="stylesheet" href="./style.css?v=4">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="" aria-label="Re:start home">Re<span class="logo-colon">:</span>start</a>
+    <p class="tagline">Every ending deserves a new beginning.</p>
+  </header>
+
+  <main>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow">Chapter One</p>
+      <h1 id="hero-title">Start again, <em>on your terms.</em></h1>
+      <p class="hero-text">
+        Fell behind on your plans or lost your momentum? Tell us what you want to restart,
+        set a goal, and pick a date. Fill in the form below to submit your reset request.
+      </p>
+    </section>
+
+    <section class="form-section" id="request-section" aria-labelledby="form-title">
+      <div class="card">
+        <h2 id="form-title">Your reset request</h2>
+        <p class="form-note">All fields are required.</p>
+
+        <form id="restart-form" action="#" method="post" novalidate>
+
+          <div class="field">
+            <label for="category">What do you want to restart?</label>
+            <select id="category" name="category" required>
+              <option value="" disabled selected>Choose a category</option>
+              <option value="Academic Life">Academic Life</option>
+              <option value="Fitness &amp; Health">Fitness &amp; Health</option>
+              <option value="Productivity">Productivity</option>
+              <option value="Personal Development">Personal Development</option>
+              <option value="Daily Habits">Daily Habits</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="goal">Your main goal</label>
+            <textarea id="goal" name="goal" rows="4" required
+              placeholder="Example: Study for 2 hours every weekday evening"
+              aria-describedby="goal-hint"></textarea>
+            <small id="goal-hint" class="hint">At least 10 characters. Be specific about what you want to achieve.</small>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="fullname">Full name</label>
+              <input type="text" id="fullname" name="fullname" autocomplete="name"
+                placeholder="Juan Dela Cruz" required>
+            </div>
+
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" autocomplete="email"
+                placeholder="juan@example.com" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="startdate">Starting date</label>
+            <input type="date" id="startdate" name="startdate" aria-describedby="date-hint" required>
+            <small id="date-hint" class="hint">Pick today or a future date.</small>
+          </div>
+
+          <fieldset class="field commitment">
+            <legend>Commitment level</legend>
+            <div class="radio-group">
+              <div class="radio-option">
+                <input type="radio" id="commit-casual" name="commitment" value="Casual" required>
+                <label for="commit-casual">Casual</label>
+              </div>
+              <div class="radio-option">
+                <input type="radio" id="commit-moderate" name="commitment" value="Moderate">
+                <label for="commit-moderate">Moderate</label>
+              </div>
+              <div class="radio-option">
+                <input type="radio" id="commit-full" name="commitment" value="Fully Committed">
+                <label for="commit-full">Fully Committed</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <div id="feedback" class="feedback" role="alert" aria-live="polite"></div>
+
+          <button type="submit" class="btn-primary">Begin my restart</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="confirmation" id="confirmation" aria-labelledby="confirm-title" aria-live="polite" hidden>
+      <div class="card">
+        <p class="eyebrow">Request received</p>
+        <h2 id="confirm-title">Your next chapter starts now, <span id="confirm-name"></span>.</h2>
+
+        <dl class="summary">
+          <div class="summary-item">
+            <dt>Restarting</dt>
+            <dd id="confirm-category"></dd>
+          </div>
+          <div class="summary-item">
+            <dt>Main goal</dt>
+            <dd id="confirm-goal"></dd>
+          </div>
+          <div class="summary-item">
+            <dt>Starting date</dt>
+            <dd id="confirm-date"></dd>
+          </div>
+          <div class="summary-item">
+            <dt>Commitment level</dt>
+            <dd id="confirm-commitment"></dd>
+          </div>
+        </dl>
+
+        <button type="button" id="reset-btn" class="btn-secondary">Submit another request</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Re:start &middot; Web Programming Laboratory Activity 3</p>
+    <p>Every ending deserves a new beginning.</p>
+  </footer>
+
+  <script src="./script.js?v=3"></script>
+</body>
+</html>
